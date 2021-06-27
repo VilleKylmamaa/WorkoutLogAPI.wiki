@@ -1,4 +1,4 @@
-|**Programmable Web Project** <br/>   *Summer 2021*||
+|**Programmable Web Project** <br/>   *Summer 2021*|
 |:--------------------------------------: |:----| 
 |**Group Number**|n/a|                        
 |**Project title** |Workout Log API|                       
