@@ -145,6 +145,14 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+The main concept is recording workout data.
+
+A workout contains exercises for which sets are recorded. An exercise could be a strength exercise such as barbell squats for which an user might want to log the weight used, repetitions achieved, repetitions in reserve (RIR) and rate of perceived exertion (RPE) for each set, or an exercise could be a cardio exercise such as cycling for which an user might want to log duration, distance, average heart rate, max heart rate and RPE for each set. For lifting, the weights used and repetitions achieved will always be recorded, but some trainees never use RIR or RPE. For cardio, one might only want to record either duration or distance.
+
+A workout may contain 0 or more exercises and an exercise may be performed in 0 or more workouts. Within a workout, 0 or more sets could be performed for each exercise.
+
+For lifting, an user might want to record data about exercises' training max, estimated max and tested max. Tested max is an actual maximum weight that a trainee has lifted. Estimated max is an approximation of an actual max, calculated from a maximal set of multiple repetitions. Training max is something used for training programming purposes, it's just a number from which to calculate workout weights, and it could in reality be much more or much less than an actual max.
+
 
 
 ## API uses
