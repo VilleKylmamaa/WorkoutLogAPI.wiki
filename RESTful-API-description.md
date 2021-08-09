@@ -153,7 +153,7 @@ For lifting, an user might want to record data about exercises' training max, es
 
 Exercises can also have programming. Programming tells the trainee how many sets to do, for how many repetitions or for how long, possibly with what RIR or RPE. The same programming can be used for many exercises or it could be different for each exercise.
 
-![Main concepts diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/Main%20concepts%20diagram.JPG)
+![Main concepts diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/main-concepts-diagram.png)
 
 ## API uses
 ---
