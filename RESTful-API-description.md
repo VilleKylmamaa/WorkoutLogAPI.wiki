@@ -95,7 +95,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 Workout Log API provides functionalities to build many kinds of workout logs. It offers a robust database structure to store all the useful data from workouts. The API is built with flexibility in mind and so most data columns are nullable so that the client can choose which ones to utilize. It can be used to build workout log applications for either strength/hypertrophy training or cardio training, or both.
 
-A WorkoutSession contains the trained Exercises and LiftingSets or CardioSets depending on which type of training is in question. LiftingSets and CardioSets store data relevant to either lifting weights or cardio training. Exercises can also contain LiftMaxData which can be used to store training, estimated and tested max data to be used for a training program or easily track progress over time. There is also the WeeklyProgramming model which can be used as a tool to help write training programs to applications.
+A WorkoutSession contains the trained Exercises and LiftingSets or CardioSets depending on which type of training is in question. WorkoutSessions are easy to browse for the client with the previous and next controls. LiftingSets and CardioSets store data relevant to either lifting weights or cardio training. Exercises can contain LiftMaxData which can be used to store training, estimated and tested max data to be used for a training program or easily track progress over time. There is also the WeeklyProgramming model which can be used as a tool to help write training programs to applications.
 
 ## Main concepts and relations
 ---
@@ -193,6 +193,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: *Write here your text*
+
+Client 1: A fully fledged gym client that includes a workout program utilizing the programming functionality and graphs for the progress of each exercise utilizing the max data functionality. When logging workout sessions the client autofills as much data as possible, such as exercises to be done, set count, weight and rep goals, based on the workout program and then calculates possible changes in the training max based on the user's entry for future workouts.
+
+Client 2: A minimalistic cardio client that mainly cares about logging a cardio exercise and it's duration, distance and average heart rate, just sticking to the workout, exercise and set functionalities. It offers some additional data such as graphs about total duration or distance traveled in each exercise over a certain time period.
 
 
 
