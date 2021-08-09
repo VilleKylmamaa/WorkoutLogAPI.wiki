@@ -194,9 +194,13 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
-Client 1: A fully fledged gym client that includes a workout program utilizing the programming functionality and graphs for the progress of each exercise utilizing the max data functionality. When logging workout sessions the client autofills as much data as possible, such as exercises to be done, set count, weight and rep goals, based on the workout program and then calculates possible changes in the training max based on the user's entry for future workouts.
+### Client 1
 
-Client 2: A minimalistic cardio client that mainly cares about logging a cardio exercise and it's duration, distance and average heart rate, just sticking to the workout, exercise and set functionalities. It offers some additional data such as graphs about total duration or distance traveled in each exercise over a certain time period.
+A fully fledged gym client that includes a workout program utilizing the programming functionality and graphs for the progress of each exercise utilizing the max data functionality. When logging workout sessions the client autofills as much data as possible, such as exercises to be done, set count, weight and rep goals, based on the workout program and then calculates possible changes in the training max based on the user's entry for future workouts.
+
+### Client 2
+
+A minimalistic cardio client that mainly cares about logging a cardio exercise and it's duration, distance and average heart rate, just sticking to the workout, exercise and set functionalities. It offers some additional data such as graphs about total duration or distance traveled in each exercise over a certain time period.
 
 
 
