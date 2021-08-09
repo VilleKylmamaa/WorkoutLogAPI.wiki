@@ -267,7 +267,7 @@ On the wger homepage click "TRY IT NOW" for a free demo. The client utilizes the
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|| 
+|All|Ville Kylmämaa|10h| 
 |||| 
 |||| 
 |||| 
