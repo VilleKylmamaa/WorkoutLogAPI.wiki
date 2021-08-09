@@ -93,9 +93,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-Workout Log API provides functionalities to build many kinds of workout logs. It offers a robust database structure to store various data from workouts. The API is built with flexibility in mind and so most data columns are nullable so that the client can choose which ones to utilize. It can be used to build workout log applications for either strength/hypertrophy training or cardio training, or both.
+Workout Log API provides functionalities to build many kinds of workout logs. It offers a robust database structure to store all the useful data from workouts. The API is built with flexibility in mind and so most data columns are nullable so that the client can choose which ones to utilize. It can be used to build workout log applications for either strength/hypertrophy training or cardio training, or both.
 
-A WorkoutSession encapsulates Exercises which encapsulate either LiftingSets or CardioSets depending on which type of Exercise is in question. LiftingSets and CardioSets store data relevant to either lifting weights or cardio training. Exercises can also encapsulate LiftMaxData which can be used to store training max data to be used for a training program or easily track progress over time because it can store the date. There is also the WeeklyProgramming model which can be used as a tool to help write training programs to applications.
+A WorkoutSession contains the trained Exercises and LiftingSets or CardioSets depending on which type of training is in question. LiftingSets and CardioSets store data relevant to either lifting weights or cardio training. Exercises can also contain LiftMaxData which can be used to store training, estimated and tested max data to be used for a training program or easily track progress over time. There is also the WeeklyProgramming model which can be used as a tool to help write training programs to applications.
 
 ## Main concepts and relations
 ---
