@@ -245,12 +245,29 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
+### wger
+
+Link to wger API: https://wger.de/en/software/api
+
+Link to wger GitHub: https://github.com/wger-project/wger
+
+wger Workout Manager is a free, open source web application that manages the user's exercises, workouts and nutrition. It also provides a REST API with full read and write access to all data for easy integration with other projects and tools.
+
+The functionalities provided by the wger API are workout log, nutrition log and an exercise database. Just like my project, the workout log is for recording data about workouts, data such as session duration, date, exercises done, weights, sets, reps, RIR. The nutrition log is for having a nutrition plan and having ingredient and meal items with data such as calories, fat, carbohydrates and protein with which to log your daily nutrition. The exercise database is for general information about exercises such as the muscle groups used in a certain exercise and description of how to do the exercise.
+
+The API is a REST API, as advertised. 
+
+Link to wger client: https://wger.de/
+
+On the wger homepage click "TRY IT NOW" for a free demo. The client utilizes the API for logging workout and nutrition data I described above and presents the data in useful form such as graphs. Of course, it also has the exercise library utilizing the exercise database.
+
+
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|All|Ville Kylmämaa|| 
 |||| 
 |||| 
 |||| 
