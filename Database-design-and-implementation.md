@@ -111,14 +111,15 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ### WorkoutSession
 
-WorkoutSession represents a workout session, for example a strength training session in the gym or a session of sprints.
+WorkoutSession represents a workout session, for example a strength training session in the gym or a cardio session of sprints.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|date_time|DateTime|date and time expressed as Python datetime object|date and time of the session|unique, non-nullable|| 
-||||||| 
-||||||| 
+|id|Integer|has to be integer|id is used as primary key|primary key|primary key|
+|date_time|DateTime|Python datetime.datetime object|date and time of the session|unique, non-nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|duration of the workout|nullable|none| 
+|body_weight|Float|Any number, integer gets converted to float|body weight on the day of the workout|nullable|none| 
 
 
 ### Exercise
