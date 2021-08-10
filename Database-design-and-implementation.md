@@ -116,9 +116,10 @@ WorkoutSession represents a workout session, for example a strength training ses
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|date_time|DateTime|date and time expressed as Python datetime object|date and time of the session|unique, non-nullable|| 
 ||||||| 
 ||||||| 
-||||||| 
+
 
 ### Exercise
 
@@ -129,6 +130,7 @@ WorkoutSession represents a workout session, for example a strength training ses
 ||||||| 
 ||||||| 
 
+
 ### LiftingSet
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -137,6 +139,7 @@ WorkoutSession represents a workout session, for example a strength training ses
 ||||||| 
 ||||||| 
 ||||||| 
+
 
 ### CardioSet
 
@@ -147,6 +150,7 @@ WorkoutSession represents a workout session, for example a strength training ses
 ||||||| 
 ||||||| 
 
+
 ### LiftMaxData
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -155,6 +159,7 @@ WorkoutSession represents a workout session, for example a strength training ses
 ||||||| 
 ||||||| 
 ||||||| 
+
 
 ### WeeklyProgramming
 
