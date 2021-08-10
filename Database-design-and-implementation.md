@@ -195,6 +195,8 @@ LiftMaxData represents max data for a certain exercise. Max data can be either t
 
 ### WeeklyProgramming
 
+WeeklyProgramming represents training programming data for a week. Helps incorporate training programs into clients.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
