@@ -134,7 +134,7 @@ Exercise represents physical activity intended to improve fitness. For example, 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
-|exercise_name|String|any string|name of the exercise|unique, non-nullable|none| 
+|exercise_name|String|any string with max length of 100 characters|name of the exercise|unique, non-nullable|none| 
 |workout_sessions|WorkoutSession model|WorkoutSession model|workout sessions during which this exercise has been done|relationship|relationship to WorkoutSession| 
 |lifting_sets|LiftingSet model|LiftingSet model|lifting sets done for this exercise, for example 3 sets of 100kg squats for 8 reps|relationship|relationship to LiftingSet| 
 |cardio_sets|CardioSet model|CardioSet model|cardio sets done for this exercise, for example 3 sets of 100m sprints|relationship|relationship to CardioSet| 
@@ -202,7 +202,7 @@ WeeklyProgramming represents training programming data for a week. Helps incorpo
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
 |week_number|Integer|has to be integer|the week number for which week this programming data is for|non-nullable|none| 
-|exercise_type|String|any string|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|nullable|none| 
+|exercise_type|String|any string with max length of 100 characters|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|nullable|none| 
 |intensity|Float|any number, integer gets automatically converted to float|intensity is usually given as the percentage of a training/estimated/tested max|nullable|none| 
 |number_of_sets|Integer|has to be integer|number of sets that should be done|nullable|none| 
 |reps|Integer|has to be integer|number of sets that should be done|nullable|none| 
