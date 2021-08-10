@@ -111,66 +111,104 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ### WorkoutSession
 
-WorkoutSession represents a workout session, for example a strength training session in the gym or a cardio session of sprints.
+WorkoutSession represents a workout session. For example, a strength training session in the gym or a cardio session of sprinting on the track.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|has to be integer|id is used as primary key|unique, non-nullable|primary key|
-|date_time|DateTime|Python datetime.datetime object|date and time of the session|unique, non-nullable|none| 
-|duration|Interval|Python datetime.timedelta() object|duration of the workout|nullable|none| 
-|body_weight|Float|Any number, integer gets converted to float|body weight on the day of the workout|nullable|none| 
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
+|date_time|DateTime|Python datetime.datetime() object|date and time of this session|unique, non-nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|duration of this workout|nullable|none| 
+|body_weight|Float|any number, integer gets automatically converted to float|body weight on the day of this workout|nullable|none| 
+|notes|String|any string with max length of 1000 characters|any additional notes about this workout session|nullable|none| 
+|exercises|Exercise model|Exercise model|exercises done during this workout|relationship|relationship to Exercise model| 
+|lifting_sets|LiftingSet model|LiftingSet model|sets of lifting weights for a certain Exercise during this workout|relationship|relationship to LiftingSet model| 
+|cardio_sets|CardioSet model|CardioSet model|sets of cardio for a certain Exercise during this workout|relationship|relationship to CardioSet| 
 
 
 ### Exercise
 
+Exercise represents physical activity intended to improve fitness. For example, squat, bench press, deadlift, running, cycling, etc.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
+|exercise_name|String|any string|name of the exercise|unique, non-nullable|none| 
+|workout_sessions|WorkoutSession model|WorkoutSession model|workout sessions during which this exercise has been done|relationship|relationship to WorkoutSession| 
+|lifting_sets|LiftingSet model|LiftingSet model|lifting sets done for this exercise, for example 3 sets of 100kg squats for 8 reps|relationship|relationship to LiftingSet| 
+|cardio_sets|CardioSet model|CardioSet model|cardio sets done for this exercise, for example 3 sets of 100m sprints|relationship|relationship to CardioSet| 
+|lift_max_data|LiftMaxData model|LiftMaxData model|Max data for this exercise, for example estimated max|relationship|relationship to LiftMaxData| 
+|weekly_programming|WeeklyProgramming model|WeeklyProgramming model|weekly training programming for this exercise|relationship|relationship to WeeklyProgramming model| 
 
 
 ### LiftingSet
 
+LiftingSet represents a set done in a certain workout for a certain exercise. For example, a set of 100kg squats for 8 reps. LiftingSet has attributes that one would log for a lifting exercise.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
+|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
+|workout_session_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to WorkoutSession.id| 
+|weight|Float|any number, integer gets automatically converted to float|weight used for this set|non-nullable|none|
+|reps|Integer|has to be integer|amount of repetitions achieved in this set|non-nullable|none|
+|reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
+|rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|rate of perceived exertion (RPE) for the set|nullable|none|
+|exercise|Exercise model|Exercise model|which Exercise this set is of|relationship|relationship to Exercise|
+|workout_session|WorkoutSession model|WorkoutSession model|the workout session during which this set was done|relationship|relationship to WorkoutSession| 
 
 
 ### CardioSet
 
+CardioSet represents a set done in a certain workout for a certain exercise. For example, a set of sprinting for 100 meters. CardioSet has attributes that one would log for a cardio exercise.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
+|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
+|workout_session_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to WorkoutSession.id| 
+|duration|Interval|Python datetime.timedelta() object|duration of this set|nullable|none|
+|distance|Float|any number, integer gets automatically converted to float|distance traveled during this set|nullable|none|
+|average_heart_rate|Integer|has to be integer|average heart rate measured during this set|nullable|none|
+|max_heart_rate|Integer|has to be integer|max heart rate measured during this set|nullable|none|
+|exercise|Exercise model|Exercise model|which Exercise this set is of|relationship|relationship to Exercise|
+|workout_session|WorkoutSession model|WorkoutSession model|the workout session during which this set was done|relationship|relationship to WorkoutSession| 
 
 
 ### LiftMaxData
 
+LiftMaxData represents max data for a certain exercise. Max data can be either training max, estimated max and tested max data which are used for a training program or to track progress over time. For example, a trainee's tested max for deadlift could be 180kg while the estimated max is 190kg and training max is 170kg.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
+|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
+|date|DateTime|Python datetime.date() object|date of this max data|non-nullable|none| 
+|training_max|Float|any number, integer gets automatically converted to float|training max is something used for training programming that might not even try to resemble a tested max|nullable|none| 
+|estimated_max|Float|any number, integer gets automatically converted to float|estimated max is an approximation of tested max which has been calculated from a hard set with a formula|nullable|none| 
+|tested_max|Float|any number, integer gets automatically converted to float|tested max is an actual max, the heaviest weight the trainee has lifted|nullable|none|
 
 
 ### WeeklyProgramming
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
+|week_number|Integer|has to be integer|the week number for which week this programming data is for|non-nullable|none| 
+|exercise_type|String|any string|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|nullable|none| 
+|intensity|Float|any number, integer gets automatically converted to float|intensity is usually given as the percentage of a training/estimated/tested max|nullable|none| 
+|number_of_sets|Integer|has to be integer|number of sets that should be done|nullable|none| 
+|reps|Integer|has to be integer|number of sets that should be done|nullable|none| 
+|reps_in_reserve|Integer|has to be integer|reps that should be left in reserve during a set|nullable|none| 
+|rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|goal rate of perceived exertion during a set|nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|goal duration of the exercise or a set, mainly for cardio|nullable|none|
+|notes|String|any string with max length of 1000 characters|any additional notes for this programming|nullable|none| 
+|exercises|Exercise model|Exercise model|the exercises for which this programming is for|relationship|relationship to Exercise model| 
 
 
 
