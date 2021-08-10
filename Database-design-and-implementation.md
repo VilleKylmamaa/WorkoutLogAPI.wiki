@@ -114,7 +114,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 WorkoutSession represents a workout session, for example a strength training session in the gym or a session of sprints.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:----a-: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 ||||||| 
 ||||||| 
