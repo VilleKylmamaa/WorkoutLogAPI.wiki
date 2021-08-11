@@ -127,7 +127,7 @@ WorkoutSession represents a workout session. For example, a strength training se
 
 ### Exercise
 
-Exercise represents physical activity intended to improve fitness. For example squat, bench press, deadlift, running, cycling, etc. This model doesn't have many attributes itself because lots of data is tied to it through relationships. exercise_name is unique as for example an entry for Squat is supposed to gather all the information through relationships about all the workout sessions Squat has been trained in, all the max data for it, etc.
+Exercise represents physical activity intended to improve fitness. For example squat, bench press, deadlift, running, cycling, etc. This model doesn't have many attributes itself because lots of data is tied to it through relationships. exercise_name is unique as for example an entry for "Bench Press" is supposed to gather all the information through relationships about all the workout sessions "Bench Press" has been trained in, all the max data for it, etc.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
