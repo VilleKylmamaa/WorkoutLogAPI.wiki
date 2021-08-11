@@ -123,13 +123,11 @@ WorkoutSession represents a workout session. For example, a strength training se
 |average_heart_rate|Integer|has to be integer|average heart rate measured during this workout|nullable|none| 
 |max_heart_rate|Integer|has to be integer|max heart rate measured during this workout|nullable|none| 
 |notes|String|any string with max length of 1000 characters|any additional notes about this workout session|nullable|none| 
-|exercises|Exercise model|Exercise model|exercises done during this workout|relationship|relationship to Exercise model| 
-|sets|Set model|Set model|completed sets for a certain Exercise during this workout|relationship|relationship to Set model| 
 
 
 ### Exercise
 
-Exercise represents physical activity intended to improve fitness. For example, squat, bench press, deadlift, running, cycling, etc.
+Exercise represents physical activity intended to improve fitness. For example, squat, bench press, deadlift, running, cycling, etc. This model doesn't have many attributes itself because lots of data is tied to it through relationships.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -137,10 +135,6 @@ Exercise represents physical activity intended to improve fitness. For example, 
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
 |exercise_name|String|any string with max length of 100 characters|name of this exercise|unique, non-nullable|none| 
 |exercise_type|String|any string with max length of 100 characters|type of this exercise, could be used to differentiate between main lifts and variation/supplementary lifts, or between lifting and cardio|nullable|none| 
-|workout_sessions|WorkoutSession model|WorkoutSession model|workout sessions during which this exercise has been done|relationship|relationship to WorkoutSession| 
-|sets|Set model|Set model|completed sets for this Exercise during a certain workout|relationship|relationship to Set model| 
-|lift_max_data|LiftMaxData model|LiftMaxData model|Max data for this exercise, for example estimated max|relationship|relationship to LiftMaxData| 
-|weekly_programming|WeeklyProgramming model|WeeklyProgramming model|weekly training programming for this exercise|relationship|relationship to WeeklyProgramming model| 
 
 
 ### Set
@@ -159,8 +153,6 @@ Set represents a set done in a certain workout for a certain exercise. The attri
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|rate of perceived exertion (RPE) for the set|nullable|none|
 |duration|Interval|Python datetime.timedelta() object|duration of this set|nullable|none|
 |distance|Float|any number, integer gets automatically converted to float|distance traveled during this set|nullable|none| 
-|exercise|Exercise model|Exercise model|which Exercise this set is of|relationship|relationship to Exercise|
-|workout_session|WorkoutSession model|WorkoutSession model|the workout session during which this set was done|relationship|relationship to WorkoutSession| 
 
 
 ### LiftMaxData
@@ -180,7 +172,7 @@ LiftMaxData represents max data for a certain exercise. Max data can be either t
 
 ### WeeklyProgramming
 
-WeeklyProgramming represents training programming data for a week. It helps incorporate training programs into clients. The attributes are flexible with being nullable so that this model can be used for programming both lifting and cardio exercises, and different types of programming. 
+WeeklyProgramming represents workout programming data used for a week of training. It helps incorporate training programs into clients. The attributes are flexible with being nullable so that this model can be used for programming both lifting and cardio exercises, and different types of programming. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -196,7 +188,6 @@ WeeklyProgramming represents training programming data for a week. It helps inco
 |duration|Interval|Python datetime.timedelta() object|goal duration of an exercise or a set, mainly for cardio|nullable|none| 
 |distance|Float|any number, integer gets automatically converted to float|goal distance traveled during an exercise or a set, mainly for cardio|nullable|none| 
 |notes|String|any string with max length of 1000 characters|any additional notes for this programming|nullable|none| 
-|exercises|Exercise model|Exercise model|the exercises for which this programming is for|relationship|relationship to Exercise model| 
 
 
 
