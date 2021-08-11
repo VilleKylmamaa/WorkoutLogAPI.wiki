@@ -136,7 +136,8 @@ Exercise represents physical activity intended to improve fitness. For example, 
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
-|exercise_name|String|any string with max length of 100 characters|name of the exercise|unique, non-nullable|none| 
+|exercise_name|String|any string with max length of 100 characters|name of this exercise|unique, non-nullable|none| 
+|exercise_type|String|any string with max length of 100 characters|type of this exercise, could be used to differentiate between main lifts and variation/supplementary lifts, or between lifting and cardio|nullable|none| 
 |workout_sessions|WorkoutSession model|WorkoutSession model|workout sessions during which this exercise has been done|relationship|relationship to WorkoutSession| 
 |lifting_sets|LiftingSet model|LiftingSet model|lifting sets done for this exercise, for example 3 sets of 100kg squats for 8 reps|relationship|relationship to LiftingSet| 
 |cardio_sets|CardioSet model|CardioSet model|cardio sets done for this exercise, for example 3 sets of 100m sprints|relationship|relationship to CardioSet| 
