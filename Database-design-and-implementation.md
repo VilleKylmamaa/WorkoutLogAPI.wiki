@@ -120,6 +120,8 @@ WorkoutSession represents a workout session. For example, a strength training se
 |date_time|DateTime|Python datetime.datetime() object|date and time of this session|unique, non-nullable|none| 
 |duration|Interval|Python datetime.timedelta() object|duration of this workout|nullable|none| 
 |body_weight|Float|any number, integer gets automatically converted to float|body weight on the day of this workout|nullable|none| 
+|average_heart_rate|Integer|has to be integer|average heart rate measured during this set|nullable|none| 
+|max_heart_rate|Integer|has to be integer|max heart rate measured during this set|nullable|none| 
 |notes|String|any string with max length of 1000 characters|any additional notes about this workout session|nullable|none| 
 |exercises|Exercise model|Exercise model|exercises done during this workout|relationship|relationship to Exercise model| 
 |lifting_sets|LiftingSet model|LiftingSet model|sets of lifting weights for a certain Exercise during this workout|relationship|relationship to LiftingSet model| 
@@ -142,9 +144,9 @@ Exercise represents physical activity intended to improve fitness. For example, 
 |weekly_programming|WeeklyProgramming model|WeeklyProgramming model|weekly training programming for this exercise|relationship|relationship to WeeklyProgramming model| 
 
 
-### LiftingSet
+### Set
 
-LiftingSet represents a set done in a certain workout for a certain exercise. For example, a set of 100kg squats for 8 reps. LiftingSet has attributes that one would log for a lifting exercise.
+Set represents a set done in a certain workout for a certain exercise. For example, a set of 100kg squats for 8 reps, or a set of sprinting for 100 meters. This model has a lot of attributes because there's a lot of data you can record about one set of exercise, and it's meant to be flexible 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -156,24 +158,8 @@ LiftingSet represents a set done in a certain workout for a certain exercise. Fo
 |reps|Integer|has to be integer|amount of repetitions achieved in this set|non-nullable|none|
 |reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|rate of perceived exertion (RPE) for the set|nullable|none|
-|exercise|Exercise model|Exercise model|which Exercise this set is of|relationship|relationship to Exercise|
-|workout_session|WorkoutSession model|WorkoutSession model|the workout session during which this set was done|relationship|relationship to WorkoutSession| 
-
-
-### CardioSet
-
-CardioSet represents a set done in a certain workout for a certain exercise. For example, a set of sprinting for 100 meters. CardioSet has attributes that one would log for a cardio exercise.
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
-|id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
-|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
-|workout_session_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to WorkoutSession.id| 
 |duration|Interval|Python datetime.timedelta() object|duration of this set|nullable|none|
-|distance|Float|any number, integer gets automatically converted to float|distance traveled during this set|nullable|none|
-|average_heart_rate|Integer|has to be integer|average heart rate measured during this set|nullable|none|
-|max_heart_rate|Integer|has to be integer|max heart rate measured during this set|nullable|none|
+|distance|Float|any number, integer gets automatically converted to float|distance traveled during this set|nullable|none| 
 |exercise|Exercise model|Exercise model|which Exercise this set is of|relationship|relationship to Exercise|
 |workout_session|WorkoutSession model|WorkoutSession model|the workout session during which this set was done|relationship|relationship to WorkoutSession| 
 
@@ -208,7 +194,8 @@ WeeklyProgramming represents training programming data for a week. Helps incorpo
 |reps|Integer|has to be integer|number of sets that should be done|nullable|none| 
 |reps_in_reserve|Integer|has to be integer|reps that should be left in reserve during a set|nullable|none| 
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|goal rate of perceived exertion during a set|nullable|none| 
-|duration|Interval|Python datetime.timedelta() object|goal duration of the exercise or a set, mainly for cardio|nullable|none|
+|duration|Interval|Python datetime.timedelta() object|goal duration of an exercise or a set, mainly for cardio|nullable|none| 
+|distance|Float|any number, integer gets automatically converted to float|goal distance traveled during an exercise or a set, mainly for cardio|nullable|none| 
 |notes|String|any string with max length of 1000 characters|any additional notes for this programming|nullable|none| 
 |exercises|Exercise model|Exercise model|the exercises for which this programming is for|relationship|relationship to Exercise model| 
 
