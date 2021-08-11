@@ -191,6 +191,25 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 |notes|String|any string with max length of 1000 characters|any additional notes for the programming|nullable|none| 
 
 
+### Association tables for many-to-many relationships
+
+#### Exercise-WorkoutSession
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to Exercise.id|
+|workout_session_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to WorkoutSession.id|
+
+#### Exercise-WeeklyProgramming
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to Exercise.id|
+|weekly_programming_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to WeeklyProgramming.id|
+
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
