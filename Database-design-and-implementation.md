@@ -148,16 +148,16 @@ Set represents a set done in a certain workout for a certain exercise. The attri
 |exercise_id|Integer|has to be integer, generates automatically|foreign key to the exercise which this set was done for|non-nullable|foreign key to Exercise.id| 
 |workout_session_id|Integer|has to be integer, generates automatically|foreign key to the workout session this set was done in|non-nullable|foreign key to WorkoutSession.id| 
 |weight|Float|any number, integer gets automatically converted to float|weight used for this set|nullable|none|
-|reps|Integer|has to be integer|amount of repetitions achieved in this set|nullable|none|
+|number_of_reps|Integer|has to be integer|amount of repetitions achieved in this set|nullable|none|
 |reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|rate of perceived exertion (RPE) for the set|nullable|none|
 |duration|Interval|Python datetime.timedelta() object|duration of this set|nullable|none|
 |distance|Float|any number, integer gets automatically converted to float|distance traveled during this set|nullable|none| 
 
 
-### LiftMaxData
+### MaxData
 
-LiftMaxData represents max data for a certain exercise. Max data can be either training max, estimated max and tested max data which are used for a training program or to track progress over time. For example, a trainee's tested max for deadlift could be 180kg while the estimated max is 190kg and training max is 170kg.
+MaxData represents max data for a certain exercise. Max data can be either training max, estimated max and tested max data which are used for a training program or to track progress over time. For example, a trainee's tested max for deadlift could be 180kg while the estimated max is 190kg and training max is 170kg.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -182,8 +182,8 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 |exercise_type|String|any string with max length of 100 characters|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|nullable|none| 
 |intensity|Float|any number, integer gets automatically converted to float|intensity is usually given as the percentage of a training/estimated/tested max|nullable|none| 
 |number_of_sets|Integer|has to be integer|number of sets that should be done|nullable|none| 
-|reps|Integer|has to be integer|number of sets that should be done|nullable|none| 
-|reps_in_reserve|Integer|has to be integer|reps that should be left in reserve during a set|nullable|none| 
+|number_of_reps|Integer|has to be integer|number of repetitions that should be done|nullable|none| 
+|reps_in_reserve|Integer|has to be integer|repetitions that should be left in reserve during a set|nullable|none| 
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|goal rate of perceived exertion during a set|nullable|none| 
 |duration|Interval|Python datetime.timedelta() object|goal duration of an exercise or a set, mainly for cardio|nullable|none| 
 |distance|Float|any number, integer gets automatically converted to float|goal distance traveled during an exercise or a set, mainly for cardio|nullable|none| 
