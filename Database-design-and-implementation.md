@@ -145,8 +145,8 @@ Set represents a set done in a certain workout for a certain exercise. The attri
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
-|exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
-|workout_session_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to WorkoutSession.id| 
+|exercise_id|Integer|has to be integer, generates automatically|foreign key to the exercise which this set was done for|non-nullable|foreign key to Exercise.id| 
+|workout_session_id|Integer|has to be integer, generates automatically|foreign key to the workout session this set was done in|non-nullable|foreign key to WorkoutSession.id| 
 |weight|Float|any number, integer gets automatically converted to float|weight used for this set|nullable|none|
 |reps|Integer|has to be integer|amount of repetitions achieved in this set|nullable|none|
 |reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
@@ -192,6 +192,12 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+Database diagram made using dbdesigner:
+
+![Database diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/database-diagram.png)
+
+
 
 ## Database implementation
 ---
