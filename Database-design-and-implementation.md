@@ -193,7 +193,7 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-Database diagram made using dbdesigner:
+Database diagram was made using dbdesigner. Many-to-many relationships are represented by association tables.
 
 ![Database diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/database-diagram.png)
 
