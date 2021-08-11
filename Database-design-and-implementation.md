@@ -117,12 +117,12 @@ WorkoutSession represents a workout session. For example, a strength training se
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
-|date_time|DateTime|Python datetime.datetime() object|date and time of this session|unique, non-nullable|none| 
-|duration|Interval|Python datetime.timedelta() object|duration of this workout|nullable|none| 
-|body_weight|Float|any number, integer gets automatically converted to float|body weight on the day of this workout|nullable|none| 
-|average_heart_rate|Integer|has to be integer|average heart rate measured during this workout|nullable|none| 
-|max_heart_rate|Integer|has to be integer|max heart rate measured during this workout|nullable|none| 
-|notes|String|any string with max length of 1000 characters|any additional notes about this workout session|nullable|none| 
+|date_time|DateTime|Python datetime.datetime() object|date and time of the session|unique, non-nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|duration of the workout|nullable|none| 
+|body_weight|Float|any number, integer gets automatically converted to float|body weight on the day of the workout|nullable|none| 
+|average_heart_rate|Integer|has to be integer|average heart rate measured during the workout|nullable|none| 
+|max_heart_rate|Integer|has to be integer|max heart rate measured during the workout|nullable|none| 
+|notes|String|any string with max length of 1000 characters|any additional notes about the workout session|nullable|none| 
 
 
 ### Exercise
@@ -133,26 +133,26 @@ Exercise represents physical activity intended to improve fitness. For example s
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
-|exercise_name|String|any string with max length of 100 characters|name of this exercise|unique, non-nullable|none| 
-|exercise_type|String|any string with max length of 100 characters|type of this exercise, could be used to differentiate between main lifts and variation/supplementary lifts, or between lifting and cardio|nullable|none| 
+|exercise_name|String|any string with max length of 100 characters|name of the exercise|unique, non-nullable|none| 
+|exercise_type|String|any string with max length of 100 characters|type of the exercise, could be used to differentiate between main lifts and variation/supplementary lifts, or between lifting and cardio|nullable|none| 
 
 
 ### Set
 
-Set represents a set done in a certain workout for a certain exercise. The attributes are flexible with being nullable so that this model can be used for both lifting and cardio exercises. For example, a set of 100kg squats for 8 reps, or a set of sprinting for 100 meters.
+Set represents a set done in a certain workout for a certain exercise. The attributes are flexible with being nullable so that the model can be used for both lifting and cardio exercises. For example, a set of 100kg squats for 8 reps, or a set of sprinting for 100 meters.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
-|exercise_id|Integer|has to be integer, generates automatically|foreign key to the exercise which this set was done for|non-nullable|foreign key to Exercise.id| 
-|workout_session_id|Integer|has to be integer, generates automatically|foreign key to the workout session this set was done in|non-nullable|foreign key to WorkoutSession.id| 
-|weight|Float|any number, integer gets automatically converted to float|weight used for this set|nullable|none|
-|number_of_reps|Integer|has to be integer|amount of repetitions achieved in this set|nullable|none|
+|exercise_id|Integer|has to be integer, generates automatically|foreign key to the exercise which the set was done for|non-nullable|foreign key to Exercise.id| 
+|workout_session_id|Integer|has to be integer, generates automatically|foreign key to the workout session the set was done in|non-nullable|foreign key to WorkoutSession.id| 
+|weight|Float|any number, integer gets automatically converted to float|weight used for the set|nullable|none|
+|number_of_reps|Integer|has to be integer|amount of repetitions achieved in the set|nullable|none|
 |reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|rate of perceived exertion (RPE) for the set|nullable|none|
-|duration|Interval|Python datetime.timedelta() object|duration of this set|nullable|none|
-|distance|Float|any number, integer gets automatically converted to float|distance traveled during this set|nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|duration of the set|nullable|none|
+|distance|Float|any number, integer gets automatically converted to float|distance traveled during the set|nullable|none| 
 
 
 ### MaxData
@@ -164,7 +164,7 @@ MaxData represents max data for a certain exercise. Max data can be either train
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
 |exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
-|date|DateTime|Python datetime.date() object|date of this max data|non-nullable|none| 
+|date|DateTime|Python datetime.date() object|date of the max data|non-nullable|none| 
 |training_max|Float|any number, integer gets automatically converted to float|training max is something used for training programming that might not even try to resemble a tested max|nullable|none| 
 |estimated_max|Float|any number, integer gets automatically converted to float|estimated max is an approximation of tested max which has been calculated from a hard set with a formula|nullable|none| 
 |tested_max|Float|any number, integer gets automatically converted to float|tested max is an actual max, the heaviest weight the trainee has lifted|nullable|none|
@@ -172,22 +172,23 @@ MaxData represents max data for a certain exercise. Max data can be either train
 
 ### WeeklyProgramming
 
-WeeklyProgramming represents workout programming data used for a week of training. It helps incorporate training programs into clients. The attributes are flexible with being nullable so that this model can be used for programming both lifting and cardio exercises, and different types of programming. 
+WeeklyProgramming represents workout programming data used for a week of training. It helps incorporate training programs into clients. The attributes are flexible with being nullable so that the model can be used for programming both lifting and cardio exercises, and different types of programming. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
-|week_number|Integer|has to be integer|the week number for which week this programming data is for|non-nullable|none| 
-|exercise_type|String|any string with max length of 100 characters|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|non-nullable|none| 
-|intensity|Float|any number, integer gets automatically converted to float|intensity is usually given as the percentage of a training/estimated/tested max, determines the weight that should be used|nullable|none| 
-|number_of_sets|Integer|has to be integer|number of sets that should be done|nullable|none| 
-|number_of_reps|Integer|has to be integer|number of repetitions that should be done|nullable|none| 
+|week_number|Integer|has to be integer|the week number for which week the programming data is for, usually 1 means first week of the program|non-nullable|none| 
+|exercise_type|String|any string with max length of 100 characters|type of the exercise which the programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|non-nullable|none| 
+|intensity|Float|any number, integer gets automatically converted to float|prescribed intensity of the exercise, which is usually given as the percentage of a training/estimated/tested max, determines the weight that should be used|nullable|none| 
+|number_of_sets|Integer|has to be integer|prescribed number of sets|nullable|none| 
+|number_of_reps|Integer|has to be integer|prescribed number of repetitions|nullable|none| 
 |reps_in_reserve|Integer|has to be integer|repetitions that should be left in reserve during a set|nullable|none| 
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|goal rate of perceived exertion during a set|nullable|none| 
-|duration|Interval|Python datetime.timedelta() object|goal duration of an exercise or a set, mainly for cardio|nullable|none| 
-|distance|Float|any number, integer gets automatically converted to float|goal distance traveled during an exercise or a set, mainly for cardio|nullable|none| 
-|notes|String|any string with max length of 1000 characters|any additional notes for this programming|nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|duration of a set or the whole session, mainly for cardio|nullable|none| 
+|distance|Float|any number, integer gets automatically converted to float|distance traveled during a set or the whole session, mainly for cardio|nullable|none| 
+|average_heart_rate|Integer|any number, integer gets automatically converted to float|average heart rate during a set or the whole session, mainly for cardio|nullable|none| 
+|notes|String|any string with max length of 1000 characters|any additional notes for the programming|nullable|none| 
 
 
 
