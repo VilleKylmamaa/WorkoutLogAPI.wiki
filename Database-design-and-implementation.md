@@ -179,8 +179,8 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
 |week_number|Integer|has to be integer|the week number for which week this programming data is for|non-nullable|none| 
-|exercise_type|String|any string with max length of 100 characters|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|nullable|none| 
-|intensity|Float|any number, integer gets automatically converted to float|intensity is usually given as the percentage of a training/estimated/tested max|nullable|none| 
+|exercise_type|String|any string with max length of 100 characters|type of the exercise which this programming is for, could be used to differentiate between main lifts and variation/supplementary lifts|non-nullable|none| 
+|intensity|Float|any number, integer gets automatically converted to float|intensity is usually given as the percentage of a training/estimated/tested max, determines the weight that should be used|nullable|none| 
 |number_of_sets|Integer|has to be integer|number of sets that should be done|nullable|none| 
 |number_of_reps|Integer|has to be integer|number of repetitions that should be done|nullable|none| 
 |reps_in_reserve|Integer|has to be integer|repetitions that should be left in reserve during a set|nullable|none| 
