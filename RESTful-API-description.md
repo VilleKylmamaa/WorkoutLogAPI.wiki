@@ -255,7 +255,9 @@ wger Workout Manager is a free, open source web application that manages the use
 
 The functionalities provided by the wger API are workout log, nutrition log and an exercise database. Just like my project, the workout log is for recording data about workouts, data such as session duration, date, exercises done, weights, sets, reps, RIR. The nutrition log is for having a nutrition plan and having ingredient and meal items with data such as calories, fat, carbohydrates and protein with which to log your daily nutrition. The exercise database is for general information about exercises such as the muscle groups used in a certain exercise and description of how to do the exercise.
 
-The API is a REST API, as advertised. A client makes a HTTP request to a URL hosted by the API client server which returns a response. An example endpoint is: "api/v2/workout/<id>/canonical_representation/" which returns a complete representation of a workout in JSON. It is stateless as no session information is retained by the server and you can make two or more requests in any order to an URL and it always returns the same data. According to the documentation, the data is cacheable so accessing or using is faster than performing many different requests. The system is also layered as the client receives only a JSON document with the requested data, and thus the client doesn't need to know whether it's communicating with the actual server or a proxy.
+The API is a REST API, as advertised. A client makes a HTTP request to a URL hosted by the API client server which returns a response. An example endpoint is: https://wger.de/api/v2/exercise/ which is an endpoint for exercise objects in JSON. It is stateless as no session information is retained by the server and you can make two or more requests in any order to an URL and it always returns the same data. According to the documentation, the data is cacheable so accessing or using is faster than performing many different requests. The system is also layered as the client receives only a JSON document with the requested data, and thus the client doesn't need to know whether it's communicating with the actual server or a proxy.
+
+Some hypermedia controls are utilized. For example, in the endpoint for exercise objects https://wger.de/api/v2/exercise/ there are controls for pagination: "next" and "previous". Each page is limited to 20 exercises and "next" is a link to the next 20 and "previous" to the previous 20.
 
 Link to wger client: https://wger.de/
 
@@ -267,6 +269,8 @@ On the wger homepage click "TRY IT NOW" for a free demo without registration. Th
 Link to Fitbit Web API documentation: https://dev.fitbit.com/build/reference/web-api/
 
 Fitbit is a company that makes smart watches, activity bracelets and smart scales and the web API is for accessing data from them or manually entered logs. One could integrate data from the mentioned devices into a workout log client. This is also a REST API where the client makes a request to the stateless API client server which returns cacheable JSON data.
+
+This API also utilizes some hypermedia. For example, on page https://dev.fitbit.com/build/reference/web-api/activity/ there's pagination.
 
 Link to example client: https://towardsdatascience.com/using-the-fitbit-web-api-with-python-f29f119621ea
 
