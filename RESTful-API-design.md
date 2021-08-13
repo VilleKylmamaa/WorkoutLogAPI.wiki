@@ -119,14 +119,14 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 |WorkoutSessionCollection|/api/workouts/|Collection of all workouts|
 |WorkoutSessionItem|/api/workouts/<date_time>/|A single workout|
-|SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/|A specific set done in a given workout for a given exercise|
+|SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
 |ExerciseCollection|/api/exercises|Collection of all exercises|
 |ExerciseItem|/api/exercises/<exercise_name>/|A single exercise|
-|MaxDataForExerciseCollection|/api/exercises/<exercise_name>/max-data/|Max data collection for a given exercise|
+|MaxDataForExerciseCollection|/api/exercises/<exercise_name>/max-data/|Max data collection for a specific exercise|
 |MaxDataItem|/api/exercises/<exercise_name>/max-data/<date_time>/|A single max data|
-|EstimateMax|/api/exercises/<exercise_name>/max-data/estimate-max/|EstimateMax resource goes through all the sets of the given exercise and finds the highest estimated max they produce using Epley's formula, one of the common formulas for estimating 1-rep maxes from higher rep sets|
+|EstimateMax|/api/exercises/<exercise_name>/max-data/estimate-max/|EstimateMax resource goes through all the sets of the specific exercise and finds the highest estimated max they produce using Epley's formula, one of the common formulas for estimating 1-rep maxes from higher rep sets|
 |WeeklyProgrammingCollection|/api/weekly-programming/|Collection of all weekly programming data|
-|WeeklyProgrammingItem|/api/weekly-programming/<week_number>/<exercise_type>/|A single weekly programming data for a given week and a given exercise type|
+|WeeklyProgrammingItem|/api/weekly-programming/<week_number>/<exercise_type>/|A single weekly programming data for a specific week and a specific exercise type|
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -171,12 +171,16 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+|WorkoutSessionCollection|gets all the workout sessions, including the exercises done within them and the sets done for the exercises|||creates a new workout session|| 
+|WorkoutSessionItem|gets in a specific workout session, including the exercises done within it and the sets done for the exercises|edits the data values in a specific workout session|||deletes a specific workout session|  
+|SetItem|gets a specific set done in a specific workout for a specific exercise|edits the specific set|||deletes the specific set|  
+|ExerciseCollection|gets all the exercises, including all their max data and the sets done for the exercises|||creates a new exercise|| 
+|ExerciseItem|gets a specific exercise, including all its max data and the sets done for it|edits the specific exercise|||deletes the specific exercise and all its max data and sets|  
+|MaxDataForExerciseCollection|gets all the max data for a specific exercise|||adds new max data entry||  
+|MaxDataItem|gets a specific max data entry for a specific exercise|edits the specific max data entry|||deletes the specific max data|  
+|EstimateMax|goes through all the sets of a specific exercise and finds the highest estimated max they produce using Epley's formula|||||  
+|WeeklyProgrammingCollection|gets all the weekly programming data|||creates a new weekly programming data entry||  
+|WeeklyProgrammingItem|gets a specific weekly programming data entry for a specific week number and exercise type|edits the specific weekly programming data entry|||deletes the specific weekly programming data entry|  
 
 
 ## API design
