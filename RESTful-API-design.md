@@ -120,7 +120,7 @@ You can get a maximum of 2.5 points after completing this section.
 |WorkoutSessionCollection|/api/workouts/|Collection of all workouts|
 |WorkoutSessionItem|/api/workouts/<date_time>/|A single workout|
 |SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
-|ExerciseCollection|/api/exercises|Collection of all exercises|
+|ExerciseCollection|/api/exercises/|Collection of all exercises|
 |ExerciseItem|/api/exercises/<exercise_name>/|A single exercise|
 |MaxDataForExerciseCollection|/api/exercises/<exercise_name>/max-data/|Max data collection for a specific exercise|
 |MaxDataItem|/api/exercises/<exercise_name>/max-data/<date_time>/|A single max data|
@@ -311,7 +311,4 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|All|Ville Kylmämaa|| 
