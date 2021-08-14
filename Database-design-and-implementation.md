@@ -353,7 +353,3 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |All|Ville Kylmämaa|20h| 
-|||| 
-|||| 
-|||| 
-|||| 
