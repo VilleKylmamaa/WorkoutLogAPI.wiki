@@ -183,7 +183,7 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 |intensity|Float|any number, integer gets automatically converted to float|prescribed intensity of the exercise, which is usually given as the percentage of a training/estimated/tested max, determines the weight that should be used|nullable|none| 
 |number_of_sets|Integer|has to be integer|prescribed number of sets|nullable|none| 
 |number_of_reps|Integer|has to be integer|prescribed number of repetitions|nullable|none| 
-|reps_in_reserve|Integer|has to be integer|repetitions that should be left in reserve during a set|nullable|none| 
+|reps_in_reserve|Integer|has to be integer|prescribed number of repetitions that should be left in reserve during a set|nullable|none| 
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|Prescribed rate of perceived exertion (RPE) for the sets|nullable|none| 
 |duration|Interval|Python datetime.timedelta() object|prescribed duration of a set or the whole session, mainly for cardio|nullable|none| 
 |distance|Float|any number, integer gets automatically converted to float|prescribed distance traveled during a set or the whole session, mainly for cardio|nullable|none| 
