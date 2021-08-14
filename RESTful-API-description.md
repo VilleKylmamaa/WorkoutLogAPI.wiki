@@ -282,7 +282,3 @@ It's a tutorial how to make a client using the API to fetch data from the user's
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |All|Ville Kylmämaa|10h| 
-|||| 
-|||| 
-|||| 
-|||| 
