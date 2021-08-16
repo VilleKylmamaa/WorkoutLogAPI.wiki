@@ -109,20 +109,20 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-### WorkoutSession
+### Workout
 
-WorkoutSession represents a workout session. For example, a strength training session in the gym or a cardio session of sprinting on the track.
+Workout represents a workout session. For example, a strength training session in the gym or a cardio session of sprinting on the track.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
-|date_time|DateTime|Python datetime.datetime() object|date and time of the session|unique, non-nullable|none| 
+|date_time|DateTime|Python datetime.datetime() object|date and time of the workout|unique, non-nullable|none| 
 |duration|Interval|Python datetime.timedelta() object|duration of the workout|nullable|none| 
 |body_weight|Float|any number, integer gets automatically converted to float|body weight on the day of the workout|nullable|none| 
 |average_heart_rate|Integer|has to be integer|average heart rate measured during the workout|nullable|none| 
 |max_heart_rate|Integer|has to be integer|max heart rate measured during the workout|nullable|none| 
-|notes|String|any string with max length of 1000 characters|any additional notes about the workout session|nullable|none| 
+|notes|String|any string with max length of 1000 characters|any additional notes about the workout|nullable|none| 
 
 
 ### Exercise
@@ -146,7 +146,7 @@ Set represents a set done in a certain workout for a certain exercise. The attri
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
 |exercise_id|Integer|has to be integer, generates automatically|foreign key to the exercise which the set was done for|non-nullable|foreign key to Exercise.id| 
-|workout_session_id|Integer|has to be integer, generates automatically|foreign key to the workout session the set was done in|non-nullable|foreign key to WorkoutSession.id| 
+|workout_id|Integer|has to be integer, generates automatically|foreign key to the workout the set was done in|non-nullable|foreign key to Workout.id| 
 |weight|Float|any number, integer gets automatically converted to float|weight used for the set|nullable|none|
 |number_of_reps|Integer|has to be integer|amount of repetitions achieved in the set|nullable|none|
 |reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
@@ -185,23 +185,23 @@ WeeklyProgramming represents workout programming data used for a week of trainin
 |number_of_reps|Integer|has to be integer|prescribed number of repetitions|nullable|none| 
 |reps_in_reserve|Integer|has to be integer|prescribed number of repetitions that should be left in reserve during a set|nullable|none| 
 |rate_of_perceived_exertion|Float|any number, integer gets automatically converted to float|Prescribed rate of perceived exertion (RPE) for the sets|nullable|none| 
-|duration|Interval|Python datetime.timedelta() object|prescribed duration of a set or the whole session, mainly for cardio|nullable|none| 
-|distance|Float|any number, integer gets automatically converted to float|prescribed distance traveled during a set or the whole session, mainly for cardio|nullable|none| 
-|average_heart_rate|Integer|any number, integer gets automatically converted to float|prescribed average heart rate during a set or the whole session, mainly for cardio|nullable|none| 
+|duration|Interval|Python datetime.timedelta() object|prescribed duration of a set or the whole workout, mainly for cardio|nullable|none| 
+|distance|Float|any number, integer gets automatically converted to float|prescribed distance traveled during a set or the whole workout, mainly for cardio|nullable|none| 
+|average_heart_rate|Integer|any number, integer gets automatically converted to float|prescribed average heart rate during a set or the whole workout, mainly for cardio|nullable|none| 
 |notes|String|any string with max length of 1000 characters|any additional notes for the programming|nullable|none| 
 
 
 ### Association tables for many-to-many relationships
 
-#### Exercise-WorkoutSession
+#### Exercise-Workout association
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |exercise_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to Exercise.id|
-|workout_session_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to WorkoutSession.id|
+|workout_id|Integer|has to be integer, generates automatically|used as foreign key|non-nullable|Foreign key to Workout.id|
 
-#### Exercise-WeeklyProgramming
+#### Exercise-WeeklyProgramming association
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
