@@ -131,7 +131,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-
+![State diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/state-diagram.png)
 
 ## Uniform interface
 
