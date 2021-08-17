@@ -132,7 +132,6 @@ Resource description is pushed to the far right because of the long URLs. You mi
 |SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
 |MaxDataForExercise|/api/exercises/<exercise_name>/max-data/|Max data collection for a specific exercise|
 |MaxDataItem|/api/exercises/<exercise_name>/max-data/<date_time>/|A single max data|
-|EstimateMax|/api/exercises/<exercise_name>/max-data/estimate-max/|EstimateMax resource goes through all the sets of the specific exercise and finds the highest estimated max they produce using Epley's formula|
 |WeeklyProgrammingCollection|/api/weekly-programming/|Collection of all weekly programming data|
 |WeeklyProgrammingForExercise|/exercises/<exercise_name>/weekly-programming/|Collection of all weekly programming data for a specific exercise|
 |WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /><br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data for a specific week and a specific exercise type|
@@ -189,7 +188,6 @@ ___
 |ExerciseItem|gets a specific exercise, including all its max data and the sets done for it|edits the specific exercise|||deletes the specific exercise and all its max data and sets|  
 |MaxDataForExerciseCollection|gets all the max data for a specific exercise|||adds new max data entry||  
 |MaxDataItem|gets a specific max data entry for a specific exercise|edits the specific max data entry|||deletes the specific max data|  
-|EstimateMax|goes through all the sets of a specific exercise and finds the highest estimated max they produce using Epley's formula|||||  
 |WeeklyProgrammingCollection|gets all the weekly programming data|||creates a new weekly programming data entry||  
 |WeeklyProgrammingItem|gets a specific weekly programming data entry for a specific week number and exercise type|edits the specific weekly programming data entry|||deletes the specific weekly programming data entry|  
 
