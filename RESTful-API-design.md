@@ -268,6 +268,11 @@ You can get a maximum of 13.75 points in this section:
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
 
+### Workout Log API Apiary
+
+https://workoutlogapi.docs.apiary.io/#
+
+
 
 ## REST conformance
 
@@ -318,8 +323,21 @@ You can get a maximum of 8.0 points in this section:
 :pencil2: *Write here your text*
 
 
+Workout Log API meets the REST principles.
+
+The API is designed with resource-oriented architecture (ROA). Every resource is addressable and every unit of data has its own unique address which is used to access it. The usage of the primary key id in the address is also fully avoided. For example, one of the unique addresses for a specific set (SetItem) is: /api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/, where the specific set is accessed through the specific workout in which it was done, the specific exercise for which it was done for, and which order number it was in the workout.
+
+A client using the API will handle everything with the following HTTP requests: GET, POST, PUT and DELETE. All the data from the resources, including error messages, that the client gets is in Mason (hypermedia enabled JSON format). When the client sends data it's always done by providing the data in JSON format, the URL of the resource and the HTTP method. Thus, the API uses uniform interface.
+
+The API is also stateless as no session information is retained by the API. You can make two or more requests in any order to an URL and it always returns the resource data just the same. The history of what the client has done before doesn't matter. Every request and response provides all the information required to complete the interaction.
+
+The API is designed with hypermedia as the engine of application state (HATEOAS) and a client can discover all the available resources it needs through the links provided by the API. There are no isolated resources, as the state diagram above depicts.
+
+Protocol semantics are clearly provided by the response or the profile. Each response includes the API's link-relations and the profile for the resource the client requested.
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |All|Ville Kylmämaa|| 
+
