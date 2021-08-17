@@ -117,23 +117,25 @@ You can get a maximum of 2.5 points after completing this section.
 
 ### API Resources
 
+Some of the resources have two resource URLs because there are two paths to the same resource. For example, you can find an ExerciseItem through the collection of all exercises, ExerciseCollection, and you can find the same ExerciseItem through ExercisesWithinWorkout which is found through the collection of all workouts, WorkoutCollection.
+
 Resource description is pushed to the far right because of the long URLs. You might have to scroll right.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |WorkoutCollection|/api/workouts/|Collection of all workouts|
-|WorkoutItem|/api/workouts/<date_time>/ <br /> /exercises/<exercise_name>/workouts/<date_time>/|A single workout|
+|WorkoutItem|/api/workouts/<date_time>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/|A single workout|
 |ExerciseCollection|/api/exercises/|Collection of all exercises|
 |ExercisesWithingWorkout|/api/workouts/<date_time>/exercises/|Collection of all exercises within a specific workout|
-|ExerciseItem|/api/exercises/<exercise_name>/ <br /> /workouts/<date_time>/exercises/<exercise_name>/|A single exercise|
-|SetCollection|/api/workouts/<date_time>/exercises/<exercise_name>/sets/ <br /> /exercises/<exercise_name>/workouts/<date_time>/sets/|A specific set done in a specific workout for a specific exercise|
-|SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/ <br /> /exercises/<exercise_name>/workouts/<date_time>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
+|ExerciseItem|/api/exercises/<exercise_name>/ <br /><br /> /workouts/<date_time>/exercises/<exercise_name>/|A single exercise|
+|SetCollection|/api/workouts/<date_time>/exercises/<exercise_name>/sets/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/|A specific set done in a specific workout for a specific exercise|
+|SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
 |MaxDataForExercise|/api/exercises/<exercise_name>/max-data/|Max data collection for a specific exercise|
 |MaxDataItem|/api/exercises/<exercise_name>/max-data/<date_time>/|A single max data|
 |EstimateMax|/api/exercises/<exercise_name>/max-data/estimate-max/|EstimateMax resource goes through all the sets of the specific exercise and finds the highest estimated max they produce using Epley's formula|
 |WeeklyProgrammingCollection|/api/weekly-programming/|Collection of all weekly programming data|
 |WeeklyProgrammingForExercise|/exercises/<exercise_name>/weekly-programming/|Collection of all weekly programming data for a specific exercise|
-|WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /> <br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data for a specific week and a specific exercise type|
+|WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /><br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data for a specific week and a specific exercise type|
 
 
 :pencil2: *Draw here your state machine diagram*
