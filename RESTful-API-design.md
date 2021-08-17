@@ -117,6 +117,8 @@ You can get a maximum of 2.5 points after completing this section.
 
 ### API Resources
 
+Resource description is pushed to the far right because of the long URLs. You might have to scroll right.
+
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |WorkoutCollection|/api/workouts/|Collection of all workouts|
@@ -131,7 +133,7 @@ You can get a maximum of 2.5 points after completing this section.
 |EstimateMax|/api/exercises/<exercise_name>/max-data/estimate-max/|EstimateMax resource goes through all the sets of the specific exercise and finds the highest estimated max they produce using Epley's formula|
 |WeeklyProgrammingCollection|/api/weekly-programming/|Collection of all weekly programming data|
 |WeeklyProgrammingForExercise|/exercises/<exercise_name>/weekly-programming/|Collection of all weekly programming data for a specific exercise|
-|WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data for a specific week and a specific exercise type|
+|WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /> <br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data for a specific week and a specific exercise type|
 
 
 :pencil2: *Draw here your state machine diagram*
