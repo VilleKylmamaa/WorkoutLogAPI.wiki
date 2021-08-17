@@ -115,10 +115,12 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
+### API Resources
+
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|WorkoutSessionCollection|/api/workouts/|Collection of all workouts|
-|WorkoutSessionItem|/api/workouts/<date_time>/|A single workout|
+|WorkoutCollection|/api/workouts/|Collection of all workouts|
+|WorkoutItem|/api/workouts/<date_time>/ <br /> /exercises/<exercise_name>/workouts/<date_time>/|A single workout|
 |SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
 |ExerciseCollection|/api/exercises/|Collection of all exercises|
 |ExerciseItem|/api/exercises/<exercise_name>/|A single exercise|
@@ -171,8 +173,8 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|WorkoutSessionCollection|gets all the workout sessions, including the exercises done within them and the sets done for the exercises|||creates a new workout session|| 
-|WorkoutSessionItem|gets in a specific workout session, including the exercises done within it and the sets done for the exercises|edits the data values in a specific workout session|||deletes a specific workout session|  
+|WorkoutCollection|gets all the workout sessions, including the exercises done within them and the sets done for the exercises|||creates a new workout session|| 
+|WorkoutItem|gets in a specific workout session, including the exercises done within it and the sets done for the exercises|edits the data values in a specific workout session|||deletes a specific workout session|  
 |SetItem|gets a specific set done in a specific workout for a specific exercise|edits the specific set|||deletes the specific set|  
 |ExerciseCollection|gets all the exercises, including all their max data and the sets done for the exercises|||creates a new exercise|| 
 |ExerciseItem|gets a specific exercise, including all its max data and the sets done for it|edits the specific exercise|||deletes the specific exercise and all its max data and sets|  
