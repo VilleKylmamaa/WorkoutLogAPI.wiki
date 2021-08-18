@@ -3,4 +3,4 @@
 |**Group Number**|n/a|                        
 |**Project title** |Workout Log API|                       
 |Author 1 name|Ville Kylmämaa|                 
-|Evaluation mode |Final deadline|                   
+|Evaluation mode |Summer deadline|                   
