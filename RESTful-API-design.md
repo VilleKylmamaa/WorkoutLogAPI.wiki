@@ -337,5 +337,5 @@ Protocol semantics are clearly provided by the response or the profile. Each res
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|| 
+|All|Ville Kylmämaa|25h| 
 
