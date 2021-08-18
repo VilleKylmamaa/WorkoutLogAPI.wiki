@@ -323,7 +323,7 @@ You can get a maximum of 8.0 points in this section:
 
 Workout Log API meets the REST principles.
 
-The API is designed with resource-oriented architecture (ROA). Every resource is addressable and every unit of data has its own unique address which is used to access it. The usage of the primary key id in the address is also fully avoided. For example, one of the unique addresses for a specific set (SetItem) is: /api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/, where the specific set is accessed through the specific workout in which it was done, the specific exercise for which it was done for, and which order number it was in the workout.
+The API is designed with resource-oriented architecture (ROA). Every resource is addressable and every unit of data has its own unique address which is used to access it. For example, one of the unique addresses for a specific set (SetItem) is: /api/workouts/<workout_id>/sets/<exercise_name>/<order_in_workout>/, where the specific set is accessed through the specific workout in which it was done, the specific exercise for which it was done for, and which order number it was in the workout.
 
 A client using the API will handle everything with the following HTTP requests: GET, POST, PUT and DELETE. All the data from the resources, including error messages, that the client gets is in Mason (hypermedia enabled JSON format). When the client sends data it's always done by providing the data in JSON format, the URL of the resource and the HTTP method. Thus, the API uses uniform interface.
 
