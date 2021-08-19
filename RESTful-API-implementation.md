@@ -94,7 +94,8 @@ The following resources and methods are implemented:
 |MaxDataForExerciseCollection|gets all the max data for a specific exercise|||adds new max data entry||  
 |MaxDataItem|gets a specific max data entry for a specific exercise|edits the specific max data entry|||deletes the specific max data|  
 |WeeklyProgrammingCollection|gets all the weekly programming data|||creates a new weekly programming data entry||  
-|WeeklyProgrammingItem|gets a specific weekly programming data entry for a specific week number and exercise type|edits the specific weekly programming data entry|||deletes the specific weekly programming data entry|  
+|WeeklyProgrammingForExercise|gets all weekly programming data entries for a specific exercise|||||  
+|WeeklyProgrammingItem|gets a specific weekly programming data entry for a specific exercise type and week number|edits the specific weekly programming data entry|||deletes the specific weekly programming data entry|  
 
 
 
