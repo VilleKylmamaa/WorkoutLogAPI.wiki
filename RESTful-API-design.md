@@ -124,17 +124,17 @@ Resource description is pushed to the far right because of the long URLs. You mi
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |WorkoutCollection|/api/workouts/|Collection of all workouts|
-|WorkoutItem|/api/workouts/<date_time>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/|A single workout|
+|WorkoutItem|/api/workouts/<workout_id>/ <br /><br /> /exercises/<exercise_name>/workouts/<workout_id>/|A single workout|
 |ExerciseCollection|/api/exercises/|Collection of all exercises|
-|ExercisesWithinWorkout|/api/workouts/<date_time>/exercises/|Collection of all exercises within a specific workout|
-|ExerciseItem|/api/exercises/<exercise_name>/ <br /><br /> /workouts/<date_time>/exercises/<exercise_name>/|A single exercise|
-|SetCollection|/api/workouts/<date_time>/exercises/<exercise_name>/sets/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/|A specific set done in a specific workout for a specific exercise|
-|SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
+|ExercisesWithinWorkout|/api/workouts/<workout_id>/exercises/|Collection of all exercises within a specific workout|
+|ExerciseItem|/api/exercises/<exercise_name>/ <br /><br /> /workouts/<workout_id>/exercises/<exercise_name>/|A single exercise|
+|SetCollection|/api/workouts/<workout_id>/exercises/<exercise_name>/sets/ <br /><br /> /exercises/<exercise_name>/workouts/<workout_id>/sets/|A specific set done in a specific workout for a specific exercise|
+|SetItem|/api/workouts/<workout_id>/sets/<exercise_name>/<order_in_workout>/ <br /><br /> /exercises/<exercise_name>/workouts/<workout_id>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
 |MaxDataForExercise|/api/exercises/<exercise_name>/max-data/|Max data collection for a specific exercise|
-|MaxDataItem|/api/exercises/<exercise_name>/max-data/<date_time>/|A single max data|
+|MaxDataItem|/api/exercises/<exercise_name>/max-data/<order_for_exercise>/|A single max data entry for a specific exercise|
 |WeeklyProgrammingCollection|/api/weekly-programming/|Collection of all weekly programming data|
 |WeeklyProgrammingForExercise|/exercises/<exercise_name>/weekly-programming/|Collection of all weekly programming data for a specific exercise|
-|WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /><br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data for a specific week and a specific exercise type|
+|WeeklyProgrammingItem|/api/weekly-programming/<exercise_type>/<week_number>/ <br /><br /> /exercises/<exercise_name>/weekly-programming/<exercise_type>/<week_number>/|A single weekly programming data entry for a specific week and a specific exercise type|
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -180,7 +180,7 @@ ___
 :pencil2: *This table might serve you as a guide*
 
 
-## Uniform interface table
+### Uniform interface table
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
