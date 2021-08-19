@@ -179,17 +179,24 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
+
+## Uniform interface table
+
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|WorkoutCollection|gets all the workout sessions, including the exercises done within them and the sets done for the exercises|||creates a new workout session|| 
+|WorkoutCollection|gets all the workout sessions|||creates a new workout session|| 
+|WorkoutsByExercise|gets all the workout sessions in which a specific exercise has been done||||| 
 |WorkoutItem|gets in a specific workout session, including the exercises done within it and the sets done for the exercises|edits the data values in a specific workout session|||deletes a specific workout session|  
-|SetItem|gets a specific set done in a specific workout for a specific exercise|edits the specific set|||deletes the specific set|  
 |ExerciseCollection|gets all the exercises, including all their max data and the sets done for the exercises|||creates a new exercise|| 
+|ExercisesWithinWorkout|gets all the exercises which were done in a specific workout|||creates a new exercise and adds it to the workout, or adds an existing one if it already exists|| 
 |ExerciseItem|gets a specific exercise, including all its max data and the sets done for it|edits the specific exercise|||deletes the specific exercise and all its max data and sets|  
+|SetCollection|gets all sets done in a specific workout for a specific exercise|||Adds a new set to the specific workout for the specific exercise||  
+|SetItem|gets a specific set done in a specific workout for a specific exercise|edits the specific set|||deletes the specific set|  
 |MaxDataForExerciseCollection|gets all the max data for a specific exercise|||adds new max data entry||  
 |MaxDataItem|gets a specific max data entry for a specific exercise|edits the specific max data entry|||deletes the specific max data|  
 |WeeklyProgrammingCollection|gets all the weekly programming data|||creates a new weekly programming data entry||  
-|WeeklyProgrammingItem|gets a specific weekly programming data entry for a specific week number and exercise type|edits the specific weekly programming data entry|||deletes the specific weekly programming data entry|  
+|WeeklyProgrammingForExercise|gets all weekly programming data entries for a specific exercise|||||  
+|WeeklyProgrammingItem|gets a specific weekly programming data entry for a specific exercise type and week number|edits the specific weekly programming data entry|||deletes the specific weekly programming data entry|  
 
 
 ## API design
