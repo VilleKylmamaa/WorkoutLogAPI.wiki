@@ -126,7 +126,7 @@ Resource description is pushed to the far right because of the long URLs. You mi
 |WorkoutCollection|/api/workouts/|Collection of all workouts|
 |WorkoutItem|/api/workouts/<date_time>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/|A single workout|
 |ExerciseCollection|/api/exercises/|Collection of all exercises|
-|ExercisesWithingWorkout|/api/workouts/<date_time>/exercises/|Collection of all exercises within a specific workout|
+|ExercisesWithinWorkout|/api/workouts/<date_time>/exercises/|Collection of all exercises within a specific workout|
 |ExerciseItem|/api/exercises/<exercise_name>/ <br /><br /> /workouts/<date_time>/exercises/<exercise_name>/|A single exercise|
 |SetCollection|/api/workouts/<date_time>/exercises/<exercise_name>/sets/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/|A specific set done in a specific workout for a specific exercise|
 |SetItem|/api/workouts/<date_time>/sets/<exercise_name>/<order_in_workout>/ <br /><br /> /exercises/<exercise_name>/workouts/<date_time>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
