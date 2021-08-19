@@ -117,7 +117,20 @@ You can get a maximum of 2.5 points after completing this section.
 
 ### API Resources
 
-Some of the resources have two resource URLs because there are two paths to the same resource. For example, you can find an ExerciseItem through the collection of all exercises, ExerciseCollection, and you can find the same ExerciseItem through ExercisesWithinWorkout which is found through the collection of all workouts, WorkoutCollection.
+
+WorkoutCollection, ExerciseCollection and WeeklyProgrammingCollection are the root level collections, which are also the links available from the API entry point.
+
+There are two linked paths that lead to the SetCollection and Set, which the state diagram should help visualize:
+
+WorkoutCollection -> Workout -> ExercisesWithinWorkout -> Exercise -> SetCollection -> Set
+
+and 
+
+ExerciseCollection -> Exercise -> WorkoutsByExercise -> Workout -> SetCollection -> Set
+
+I have designed this structure because I considered that when adding workouts the path starting from WorkoutCollection is natural, but when searching for data for a specific exercise, for example for finding all the workouts the exercise has been trained in or for graphing max data entries, it's logical to start from ExerciseCollection.
+
+Some of the resources have two resource URLs because there are two paths to the same resource. They are also represented twice in the state diagram. For example.
 
 Resource description is pushed to the far right because of the long URLs. You might have to scroll right.
 
@@ -140,6 +153,7 @@ Resource description is pushed to the far right because of the long URLs. You mi
 :pencil2: *Draw here your state machine diagram*
 
 ### State Diagram
+
 
 ![State diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/state-diagram.png)
 
