@@ -164,6 +164,7 @@ MaxData represents max data for a certain exercise. Max data can be either train
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
 |exercise_id|Integer|has to be integer, generates automatically|used as foreign key|foreign key|foreign key to Exercise.id| 
+|order_for_exercise|Integer|has to be integer|order of the max data for the exercise|non-nullable|none| 
 |date_time|DateTime|Python datetime.datetime() object|date and time of the max data|non-nullable|none| 
 |training_max|Float|any number, integer gets automatically converted to float|training max is something used for training programming that might not even try to resemble a tested max|nullable|none| 
 |estimated_max|Float|any number, integer gets automatically converted to float|estimated max is an approximation of tested max which has been calculated from a hard set with a formula|nullable|none| 
