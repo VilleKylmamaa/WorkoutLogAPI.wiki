@@ -226,6 +226,6 @@ I would heavily recommend students to take the multiple deadlines option and hav
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|1h 30min| 
+|All|Ville Kylmämaa|1h| 
 
 
