@@ -126,7 +126,7 @@ Discuss in this section the things that you would have done differently if you s
 :pencil2: *Write here your text*
 
 
-The main thing I would have done differently is do the course with the multiple deadlines option and a team. This course was a ton of work alone and also a little shorter during the summer than spring. I followed the Mattermost chat and Moodle page for finding team, but I should have made posts myself too. Early on, I underestimated the work load.
+The main thing I would have done differently is do the course with the multiple deadlines option and a team. This course was a ton of work alone and also a little shorter during the summer than spring. I followed the Mattermost chat and Moodle page for finding team, but I should have made a post myself. Early on, I underestimated the work load.
 
 The multiple deadlines and meetings would have greatly helped organize everything. Discussions with team members and the feedback from staff meetings would likely have solved a number of problems earlier. When you notice a problem late, there will be so much code and documentation that you have to update. Given this, I better realize the value of the time put into designing before implementation.
 
@@ -226,6 +226,6 @@ I would heavily recommend students to take the multiple deadlines option and hav
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|1h| 
+|All|Ville Kylmämaa|1h 30min| 
 
 
