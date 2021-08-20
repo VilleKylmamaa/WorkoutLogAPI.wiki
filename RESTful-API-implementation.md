@@ -89,7 +89,7 @@ The following resources and methods are implemented:
 |ExerciseCollection|gets all the exercises, including all their max data and the sets done for the exercises|||creates a new exercise|| 
 |ExercisesWithinWorkout|gets all the exercises which were done in a specific workout|||creates a new exercise and adds it to the workout, or adds an existing one if it already exists|| 
 |ExerciseItem|gets a specific exercise, including all its max data and the sets done for it|edits the specific exercise|||deletes the specific exercise and all its max data and sets|  
-|SetCollection|gets all sets done in a specific workout for a specific exercise|||Adds a new set to the specific workout for the specific exercise||  
+|SetsWithinWorkout|gets all sets done in a specific workout for a specific exercise|||Adds a new set to the specific workout for the specific exercise||  
 |SetItem|gets a specific set done in a specific workout for a specific exercise|edits the specific set|||deletes the specific set|  
 |MaxDataForExerciseCollection|gets all the max data for a specific exercise|||adds new max data entry||  
 |MaxDataItem|gets a specific max data entry for a specific exercise|edits the specific max data entry|||deletes the specific max data|  
