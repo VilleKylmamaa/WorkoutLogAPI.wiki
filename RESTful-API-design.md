@@ -122,11 +122,11 @@ WorkoutCollection, ExerciseCollection and WeeklyProgrammingCollection are the ro
 
 There are two linked paths that lead to the SetsWithinWorkout and SetItem, which the state diagram should help visualize:
 
-WorkoutCollection -> WorkoutItem -> ExercisesWithinWorkout -> ExerciseItem -> SetsWithinWorkout -> SetItem
+WorkoutCollection -> Workout-> ExercisesWithinWorkout -> Exercise-> SetsWithinWorkout -> Set
 
 and 
 
-ExerciseCollection -> ExerciseItem -> WorkoutsByExercise -> WorkoutItem -> SetsWithinWorkout -> SetItem
+ExerciseCollection -> Exercise-> WorkoutsByExercise -> Workout-> SetsWithinWorkout -> Set
 
 I have designed this structure because I considered that when adding workouts the path starting from WorkoutCollection is natural, but when searching for data for a specific exercise, for example for finding all the workouts the exercise has been trained in or for graphing max data entries, it's logical to start from ExerciseCollection.
 
