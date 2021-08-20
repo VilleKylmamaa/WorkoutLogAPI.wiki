@@ -77,6 +77,8 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+:pencil2: *Write here your text*
+
 ### Functional requirements
 
 ---
