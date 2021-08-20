@@ -219,7 +219,7 @@ Make sincere comments about the course. How this course could be improved? What 
 :pencil2: *Write here your text*
 
 
-I would heavily recommend students to take the multiple deadlines option and have teams. The amount of required documentation is heavy but I also understand why that is. I think the material on Lovelace is good which made the course doable for me alone. 
+I would heavily recommend students to take the multiple deadlines option and have teams. The amount of required documentation is heavy but I also understand why that is. I think the course material on Lovelace is good which made the course doable for me alone. 
 
 
 
