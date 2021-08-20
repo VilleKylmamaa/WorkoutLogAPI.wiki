@@ -131,6 +131,17 @@ You can get a maximum of 2.0 points in this section:
 
 ![Use case diagram](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/use-case-diagram.png)
 
+Viewing completed workouts uses WorkoutCollection -> Workout -> ExercisesWithinWorkout -> Exercise -> SetsWithinWorkout
+
+Adding a new workout uses add-workout in WorkoutCollection -> Workout -> add-exercise in ExercisesWithinWorkout -> Exercise -> add-set in SetsWithinWorkout
+
+Adding max data uses ExerciseCollection -> Exercise -> add-max-data in MaxDataForExercise
+
+Viewing max data graphs uses ExerciseCollection -> Exercise -> MaxDataForExercise
+
+Viewing training program uses WeeklyProgrammingCollection
+
+Any editing or deleting uses the singled out Item of the corresponding resource.
 
 
 ## Client design
