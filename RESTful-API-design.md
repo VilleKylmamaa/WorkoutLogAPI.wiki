@@ -120,13 +120,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 WorkoutCollection, ExerciseCollection and WeeklyProgrammingCollection are the root level collections, which are also the links available from the API entry point.
 
-There are two linked paths that lead to the SetCollection and Set, which the state diagram should help visualize:
+There are two linked paths that lead to the SetsWithinWorkout and SetItem, which the state diagram should help visualize:
 
-WorkoutCollection -> Workout -> ExercisesWithinWorkout -> Exercise -> SetCollection -> Set
+WorkoutCollection -> WorkoutItem -> ExercisesWithinWorkout -> ExerciseItem -> SetsWithinWorkout -> SetItem
 
 and 
 
-ExerciseCollection -> Exercise -> WorkoutsByExercise -> Workout -> SetCollection -> Set
+ExerciseCollection -> ExerciseItem -> WorkoutsByExercise -> WorkoutItem -> SetsWithinWorkout -> SetItem
 
 I have designed this structure because I considered that when adding workouts the path starting from WorkoutCollection is natural, but when searching for data for a specific exercise, for example for finding all the workouts the exercise has been trained in or for graphing max data entries, it's logical to start from ExerciseCollection.
 
@@ -141,7 +141,7 @@ Resource description is pushed to the far right because of the long URLs. You mi
 |ExerciseCollection|/api/exercises/|Collection of all exercises|
 |ExercisesWithinWorkout|/api/workouts/<workout_id>/exercises/|Collection of all exercises within a specific workout|
 |ExerciseItem|/api/exercises/<exercise_name>/ <br /><br /> /workouts/<workout_id>/exercises/<exercise_name>/|A single exercise|
-|SetCollection|/api/workouts/<workout_id>/exercises/<exercise_name>/sets/ <br /><br /> /exercises/<exercise_name>/workouts/<workout_id>/sets/|A specific set done in a specific workout for a specific exercise|
+|SetsWithinWorkout|/api/workouts/<workout_id>/exercises/<exercise_name>/sets/ <br /><br /> /exercises/<exercise_name>/workouts/<workout_id>/sets/|All sets done in a specific workout for a specific exercise|
 |SetItem|/api/workouts/<workout_id>/sets/<exercise_name>/<order_in_workout>/ <br /><br /> /exercises/<exercise_name>/workouts/<workout_id>/sets/<order_in_workout>/|A specific set done in a specific workout for a specific exercise|
 |MaxDataForExercise|/api/exercises/<exercise_name>/max-data/|Max data collection for a specific exercise|
 |MaxDataItem|/api/exercises/<exercise_name>/max-data/<order_for_exercise>/|A single max data entry for a specific exercise|
@@ -204,7 +204,7 @@ ___
 |ExerciseCollection|gets all the exercises, including all their max data and the sets done for the exercises|||creates a new exercise|| 
 |ExercisesWithinWorkout|gets all the exercises which were done in a specific workout|||creates a new exercise and adds it to the workout, or adds an existing one if it already exists|| 
 |ExerciseItem|gets a specific exercise, including all its max data and the sets done for it|edits the specific exercise|||deletes the specific exercise and all its max data and sets|  
-|SetCollection|gets all sets done in a specific workout for a specific exercise|||Adds a new set to the specific workout for the specific exercise||  
+|SetsWithinWorkout|gets all sets done in a specific workout for a specific exercise|||Adds a new set to the specific workout for the specific exercise||  
 |SetItem|gets a specific set done in a specific workout for a specific exercise|edits the specific set|||deletes the specific set|  
 |MaxDataForExerciseCollection|gets all the max data for a specific exercise|||adds new max data entry||  
 |MaxDataItem|gets a specific max data entry for a specific exercise|edits the specific max data entry|||deletes the specific max data|  
