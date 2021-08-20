@@ -171,7 +171,9 @@ Comment where you encountered the main difficulties while doing your project wor
 :pencil2: *Write here your text*
 
 
-I had very little experience with databases beforehand so I found making the different kinds of relationships and all the restraints work challenging. I had trouble figuring out the general structure. The multiple paths to the same resource added a lot of work. Perhaps I made it a little bit harder than it needed to be. I kept changing between having exercises as unique and non-unique. In general, deciding what is unique and what is not was hard for a workout log because workouts and what happens in them aren't particularly unique. Basically the only guaranteed unique thing I can think of in a workout is the date and time it happens.
+I had very little experience with databases beforehand so I found making the different kinds of relationships and all the restraints work challenging. I also had no prior exercise with APIs. I had trouble figuring out the general structure. The multiple paths to the same resource added a lot of work. Perhaps I made it a little bit harder than it needed to be.
+
+I kept changing between having exercises as unique and non-unique. In general, deciding what is unique and what is not was hard for a workout log because workouts and what happens in them aren't particularly unique. Basically the only guaranteed unique thing I can think of in a workout is the date and time it happens.
 
 Which brings us to datetime. If a workout's date is unique, then you can't store multiple workouts on one day, so you need datetime. Datetime is ridiculously hard to deal with in a Flask SQLAlchemy API. A datetime column has to store a datetime object but JSON can't serialize a datetime object so you have to do conversions from object to string and string to object.
 
