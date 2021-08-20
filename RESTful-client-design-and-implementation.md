@@ -79,6 +79,16 @@ You can get a maximum of 1.0 points in this section:
 
 :pencil2: *Write here your text*
 
+The purpose of the application is to run a workout log for strength and hypertrophy training in the gym. The goal is to be able to store workout data, that is, the exercises and sets done in the workouts. The user should be able to edit and delete the stored data.
+
+Additionally, the user can store max data for an exercise, which the application will graph over time the purpose of following progress.
+
+The application also includes a workout program utilizing the WeeklyProgramming resource. Whether it's just for view or fully integrated so that the application will calculate the following training sessions from it, will depend on the time commitment for this task as this course is focused on the API.
+
+
+
+---
+
 ### Functional requirements
 
 ---
