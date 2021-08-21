@@ -78,11 +78,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
-There are additional resources that the API could provide. For example, there could be a resource called EstimateMax which in response to a GET request iterates over all sets done for a specific exercise and using a formula for estimating 1-rep max from a non-maximal set, finds the highest estimate, helping the automatization of max data collection.
+There are additional resources that the API could provide. For example, a 1-rep max calculator, so that clients don't have to use another source for estimating their maxes. There could also be a fun resource which in response to a GET request iterates over all sets done for a specific exercise and using a formula for estimating 1-rep max from a non-maximal set, finds the highest estimate.
 
 Training program could perhaps be more integrated on the API side. However, given that there are tons of different kinds of workout programs, trying to make an all-fit or near all-fit structure is difficult. At that point you might be just designing another Excel sheets.
 
-The client should be prettier, as a sweet-looking GUI is basically required from all applications nowadays. On the functionality side, I would mainly focus on integrating a training program to automatically provide workouts. The exercises that should be done, how many reps and sets, for what intensity and RIR, etc. 
+A sweet-looking and easy-to-use GUI is basically required from all applications nowadays, so that can always be worked on. On the functionality side, I would mainly focus on integrating a training program to automatically provide workouts, i.e. the exercises that should be done, how many reps and sets, for what intensity and RIR, etc. 
 
 
 
@@ -221,7 +221,11 @@ Make sincere comments about the course. How this course could be improved? What 
 :pencil2: *Write here your text*
 
 
-I would heavily recommend students to take the multiple deadlines option and have teams. The amount of required documentation is heavy but I also understand why that is. I think the course material on Lovelace and the GitHub sensorhub example are good which made the course doable for me alone. 
+I would heavily recommend students to take the multiple deadlines option and have teams. The amount of required documentation is heavy but I also understand why that is. I think the course material on Lovelace and the GitHub sensorhub example are good which made the course doable for me alone. More examples of different kinds of cases could always be given but it's good to let students figure stuff out on their own too.
+
+I like that the course includes both the API and the client. I think the evaluation weight of the API vs. the client is proper with the main focus being on the API since a proper GUI client could be a whole course on its own.
+
+I found the course very useful. It forced me to learn a lot.
 
 
 
