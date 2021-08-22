@@ -223,6 +223,12 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+![Screen Workflow](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/screenflow.png)
+
+The pink text means button links. Everything else is through the navbar.
+
+
+
 ## Client implementation
 
 ---
