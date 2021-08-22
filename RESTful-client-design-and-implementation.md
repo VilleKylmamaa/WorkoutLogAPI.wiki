@@ -308,4 +308,4 @@ The pink text means button links. Everything else is through the navbar.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|| 
+|All|Ville Kylmämaa|30h| 
