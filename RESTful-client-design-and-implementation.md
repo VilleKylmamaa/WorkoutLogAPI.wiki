@@ -183,7 +183,7 @@ You can get a maximum of 1.5 points in this section:
 
 ![GUI Layout](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/gui-layout.png)
 
-I chose dark mode but an actual app would have light mode available too. I don't want it all grey and gloomy, I like some colors that stick out.
+I chose dark mode. I don't want it all grey and gloomy though, I like some colors that stick out.
 
 
 ### Screen workflow
