@@ -179,7 +179,7 @@ Which brings us to datetime. If a workout's date is unique, then you can't store
 
 I wanted to have datetime in the URL for a specific workout. All those microseconds are ugly and make asking for a valid request from a client just awful so I tried to cut them out. Not too difficult for a string but Flask takes the URL for the resource straight from the database, where it sits as a datetime object, so the URL will contain the microseconds no matter what. That means you can't find the resource without the microseconds. I tried turning everything from seconds to microseconds to 0, but datetime object still always has all those zeros all the way down to microseconds. I even tried padding strings with enough zeros but just couldn't get it to work before I gave up.
 
-I didn't find anything particularly easy.
+I had some prior experience with HTML, CSS, JavaScript and jQuery, so implementing the application was quite easy, except ajax calls are a lot of trouble because of their asynchronous nature.
 
 
 
