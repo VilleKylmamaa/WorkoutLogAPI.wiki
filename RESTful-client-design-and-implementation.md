@@ -306,31 +306,31 @@ The pink text means button links. Everything else is through the navbar.
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
 
-Start
+Start.
 
 ![Client screencap 1](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-1.png)
 
-Add a new workout, GET and POST minimum requirement satisfied
+Add a new workout, GET and POST minimum requirement satisfied.
 
 ![Client screencap 2](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-2.png)
 
-Add two exercises and a bunch of sets for a bunch more GETs and POSTs
+Add two exercises and a bunch of sets for a bunch more GETs and POSTs.
 
 ![Client screencap 3](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-3.png)
 
-Go to edit the workout information
+Go to edit the workout information.
 
 ![Client screencap 4](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-4.png)
 
-Click edit, PUT minimum requirement satisfied
+Click edit, PUT minimum requirement satisfied.
 
 ![Client screencap 5](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-5.png)
 
-Go back to home screen, think I hit F5 to get there because it loaded all the static files again
+Go back to home screen, think I hit F5 to get there because it loaded all the static files again.
 
 ![Client screencap 6](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-6.png)
 
-Deleted two workouts, DELETE minimum requirement satisfied
+Deleted two workouts, DELETE minimum requirement satisfied.
 
 ![Client screencap 7](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-7.png)
 
