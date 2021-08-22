@@ -133,7 +133,7 @@ Exercise represents physical activity intended to improve fitness. For example s
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|id is used as primary key|unique, non-nullable|primary key|
-|exercise_name|String|any string with max length of 100 characters|name of the exercise|unique, non-nullable|none| 
+|exercise_name|String|any string with minimum length of 1 and max length of 100 characters|name of the exercise|unique, non-nullable|none| 
 |exercise_type|String|any string with max length of 100 characters|type of the exercise, could be used to differentiate between main lifts and variation/supplementary lifts, or between lifting and cardio|nullable|none| 
 
 
