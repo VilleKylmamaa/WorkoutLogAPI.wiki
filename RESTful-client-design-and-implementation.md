@@ -310,7 +310,7 @@ Start.
 
 ![Client screencap 1](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-1.png)
 
-Add a new workout, GET and POST minimum requirement satisfied.
+Add a new workout. GET and POST minimum requirement satisfied.
 
 ![Client screencap 2](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-2.png)
 
@@ -322,15 +322,15 @@ Go to edit the workout information.
 
 ![Client screencap 4](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-4.png)
 
-Click edit, PUT minimum requirement satisfied.
+Click edit. PUT minimum requirement satisfied.
 
 ![Client screencap 5](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-5.png)
 
-Go back to home screen, think I hit F5 to get there because it loaded all the static files again.
+Go back to home screen. I hit F5 to get there out of habit; it loaded all the static files again.
 
 ![Client screencap 6](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-6.png)
 
-Deleted two workouts, DELETE minimum requirement satisfied.
+Deleted two workouts. DELETE minimum requirement satisfied.
 
 ![Client screencap 7](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-7.png)
 
