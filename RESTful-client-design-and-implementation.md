@@ -305,6 +305,22 @@ The pink text means button links. Everything else is through the navbar.
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+![Client screencap 1](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-1.png)
+
+![Client screencap 2](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-2.png)
+
+![Client screencap 3](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-3.png)
+
+![Client screencap 4](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-4.png)
+
+![Client screencap 5](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-5.png)
+
+![Client screencap 6](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-6.png)
+
+![Client screencap 7](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-7.png)
+
+
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
