@@ -80,9 +80,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 There are additional resources that the API could provide. For example, a 1-rep max calculator, so that clients don't have to use another source for estimating their maxes. There could also be a fun resource which in response to a GET request iterates over all sets done for a specific exercise and using a formula for estimating 1-rep max from a non-maximal set, finds the highest estimate.
 
+The API could also incorporate nutrition log functionality and exercise information database like the wger API I reviewed on the "DL1. RESTful API description" page.
+
 Training program could perhaps be more integrated on the API side. However, given that there are tons of different kinds of workout programs, trying to make an all-fit or near all-fit structure is difficult. At that point you might be just designing another Excel sheets.
 
-A sweet-looking and easy-to-use GUI is basically required from all applications nowadays, so that can always be worked on. On the functionality side, I would mainly focus on integrating a training program to automatically provide workouts, i.e. the exercises that should be done, how many reps and sets, for what intensity and RIR, etc. 
+A sweet-looking and easy-to-use GUI is basically required from all applications nowadays, so that can always be worked on. Responsiveness and page transitions could be improved. On the functionality side, I would mainly focus on integrating a training program to automatically provide workouts, i.e. the exercises that should be done, how many reps and sets, for what intensity and RIR, etc. 
 
 
 
