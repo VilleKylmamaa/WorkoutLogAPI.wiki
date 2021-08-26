@@ -225,8 +225,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ![Screen Workflow](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/screenflow.png)
 
-The pink text means button links. Everything else is through the navbar.
-
 
 
 ## Client implementation
@@ -334,9 +332,62 @@ Deleted two workouts. DELETE minimum requirement satisfied.
 
 ![Client screencap 7](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/client-screencaps/client-screencap-7.png)
 
+---
+
+Another API the client uses is canvasJS: [https://canvasjs.com/](https://canvasjs.com/). However, usage of the API doesn't happen with HTTP methods. The script is imported in the HTML and then programmed in the workoutlog.js file following the API documentation like so:
+
+```javascript
+function renderGraph(body) {
+    let max_data = [];
+    body.items.forEach(function (item) {
+        max_data.push({ x: new Date(item.date), y: item.estimated_max });
+    });
+    
+    var options = {
+        animationEnabled: true,
+        theme: "dark1",
+        title:{
+            text: "Estimated Max"
+        },
+        axisX:{
+            valueFormatString: "YYYY MMM",
+            lineColor: "#0ecae3",
+        },
+        axisY: {
+            title: "Weight",
+            suffix: " kg",
+            titleFontColor: "#51CDA0",
+            lineColor: "#0ecae3",
+            gridColor: "grey"
+        },
+        toolTip:{
+            shared:true
+        },  
+        legend:{
+            cursor:"pointer",
+            verticalAlign: "bottom",
+            horizontalAlign: "left",
+            dockInsidePlotArea: true
+        },
+        data: [{
+            type: "line",
+            showInLegend: true,
+            name: "Estimated Max",
+            markerType: "square",
+            xValueFormatString: "YYYY-MMM-DD",
+            color: "white",
+            lineColor: "#51CDA0",
+            yValueFormatString: "#,##0 kg",
+            dataPoints: max_data
+        }]
+    };
+    $("#chartContainer").CanvasJSChart(options);
+}
+```
+
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|30h| 
+|All|Ville Kylmämaa|35h| 
