@@ -334,7 +334,7 @@ Deleted two workouts. DELETE minimum requirement satisfied.
 
 ---
 
-Another API the client uses is canvasJS: [https://canvasjs.com/](https://canvasjs.com/). However, usage of the API doesn't happen with HTTP methods. The script is imported in the HTML and then programmed in the workoutlog.js file following the API documentation like so:
+Another API the client uses is canvasJS: [https://canvasjs.com/](https://canvasjs.com/). The API is used to program the max data graphs. The graphs have a small "CanvasJS Trial" on the bottom right because I'm not paying for the licence. Usage of the API doesn't happen with HTTP methods. The script is imported in the HTML and then programmed in the workoutlog.js file following the API documentation like so:
 
 ```javascript
 function renderGraph(body) {
