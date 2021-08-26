@@ -183,7 +183,7 @@ You can get a maximum of 1.5 points in this section:
 
 ![GUI Layout](https://raw.githubusercontent.com/VilleKylmamaa/WorkoutLogAPI/main/uploads/gui-layout.png)
 
-I chose dark mode. I don't want it all grey and gloomy though, I like some colors that stick out.
+I chose dark mode. I don't want it all grey and gloomy though, I like some colors that stick out. The colors look poor on the wireframing tool I tried, MockFlow, and will look better on the actual client.
 
 
 ### Screen workflow
