@@ -225,6 +225,6 @@ Main errors I detected thanks to testing were schema errors such as wrong types 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Ville Kylmämaa|30h| 
+|All|Ville Kylmämaa|35h| 
 
 
