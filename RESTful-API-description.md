@@ -95,7 +95,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 Workout Log API provides functionalities to build many kinds of workout logs. It offers a robust database structure to store all the useful data from workouts. The API is built with flexibility in mind and so most data columns are nullable so that the client can choose which ones to utilize. It can be used to build workout log applications for either strength/hypertrophy training or cardio training, or both.
 
-A Workout contains the trained Exercises and the Sets done for that exercise. Workouts are easy to browse for the client with the previous and next controls. Sets store data relevant to either lifting weights or cardio training. Exercises can contain MaxData which can be used to store training, estimated and tested max data to be used for a training program or easily track progress over time. There is also the WeeklyProgramming resource which can be used as a tool to help write training programs to applications.
+A Workout contains the trained Exercises and the Sets done for that exercise. Sets store data relevant to either lifting weights or cardio training. Exercises can contain MaxData which can be used to store training, estimated and tested max data to be used for a training program or easily track progress over time. There is also the WeeklyProgramming resource which can be used as a tool to help write training programs to applications.
 
 ## Main concepts and relations
 ---
