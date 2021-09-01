@@ -146,7 +146,7 @@ Set represents a set done in a certain workout for a certain exercise. The attri
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer|has to be integer, generates automatically|used as primary key|unique, non-nullable|primary key|
 |exercise_id|Integer|has to be integer, generates automatically|foreign key to the exercise which the set was done for|non-nullable|foreign key to Exercise.id| 
-|workout_id|Integer|has to be integer, generates automatically|foreign key to the workout the set was done in|non-nullable|foreign key to Workout.id| 
+|workout_id|Integer|has to be integer, generates automatically|foreign key to the workout the set was done in|non-nullable|foreign key to Workout.workout_id| 
 |weight|Float|any number, integer gets automatically converted to float|weight used for the set|nullable|none|
 |number_of_reps|Integer|has to be integer|amount of repetitions achieved in the set|nullable|none|
 |reps_in_reserve|Integer|has to be integer|amount of repetitions that could still have been done after the termination of the set, i.e. left in reserve|nullable|none|
